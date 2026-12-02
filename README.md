@@ -2,7 +2,7 @@
 
 Independent FinTech engineering and business analytics demonstration. A Java 17 payment lifecycle simulator produces deterministic synthetic transactions, an independent Python/SQLite pipeline replays events and reconciles expected settlement with a synthetic statement, and a responsive reporting workspace explores outcomes. **No real payments, card data, customer information or financial accounts.**
 
-[Architecture](ARCHITECTURE.md) · [Live dashboard (after Pages deployment)](https://dutuvalentin16-dev.github.io/payments-processing-intelligence/) · [Dashboard screenshots (after deployment)](https://dutuvalentin16-dev.github.io/payments-processing-intelligence/screenshots/desktop-light.png)
+[Architecture](ARCHITECTURE.md) · [Live dashboard](https://dutuvalentin16-dev.github.io/payments-processing-intelligence/) · [Dashboard screenshots](https://dutuvalentin16-dev.github.io/payments-processing-intelligence/screenshots/desktop-light.png)
 
 ## Business questions
 
@@ -70,7 +70,7 @@ python -m playwright install chromium
 python tests/browser_smoke.py
 ```
 
-Java tests exercise 24 assertions, including replay conflicts, invalid transitions, partial capture, multiple refunds and settlement bounds. The 36 Python/API tests cover cross-engine event replay, source totals, settlement classifications, journal balances, tamper rejection, canonical export and API filters. Chromium acceptance exercises both themes, desktop/mobile navigation, merchant/month filtering, transaction search, pagination, reconciliation and CSV downloads. CI is configured to repeat the checks, build and smoke-test the Docker API, regenerate screenshots and publish the verified static dashboard. On a new repository, set Pages source to GitHub Actions. Local Docker execution is not required for the Java/Python tests.
+Java tests exercise 24 assertions, including replay conflicts, invalid transitions, partial capture, multiple refunds and settlement bounds. The 36 Python/API tests cover cross-engine event replay, source totals, settlement classifications, journal balances, tamper rejection, canonical export and API filters. Chromium acceptance exercises both themes, desktop/mobile navigation, merchant/month filtering, transaction search, pagination, reconciliation and CSV downloads. CI is configured to repeat the checks, build and smoke-test the Docker API, regenerate screenshots and publish the verified static dashboard. This repository publishes its validated dashboard through GitHub Actions. Local Docker execution is not required for the Java/Python tests.
 
 ## Limits
 
